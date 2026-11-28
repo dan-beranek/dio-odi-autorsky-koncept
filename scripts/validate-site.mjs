@@ -8,7 +8,7 @@ import { exposedAttributeTranslations, translations } from "./translations.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = "https://concept.danielberanek.cz/";
 const projectPath = "/";
-const imageUrl = `${siteUrl}assets/dio-odi-social-v1.png`;
+const imageUrl = `${siteUrl}assets/social/dio-odi-symbol-og.png`;
 const robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
 const citations = [
   "https://doi.org/10.5281/zenodo.21610934",
@@ -23,8 +23,8 @@ const citations = [
   "https://doi.org/10.5281/zenodo.24123228",
 ];
 const imageAlt = {
-  cs: "DIO/ODI – AI visibility, entity resolution a znalostní infrastruktura",
-  en: "DIO/ODI – AI visibility, entity resolution and knowledge infrastructure",
+  cs: "Výrazný síťový symbol DIO/ODI se šesti uzly na tmavém pozadí",
+  en: "The DIO/ODI six-node network symbol on a dark background.",
 };
 
 const artifactMetadata = JSON.parse(await readFile(join(root, "metadata/artifact-metadata.json"), "utf8"));
@@ -501,13 +501,21 @@ for (const pair of pairs) {
   }
 }
 
-const imagePath = join(root, "assets/dio-odi-social-v1.png");
+const imagePath = join(root, "assets/social/dio-odi-symbol-og.png");
 const image = await readFile(imagePath);
 const imageInfo = await stat(imagePath);
 if (image.subarray(1, 4).toString("ascii") !== "PNG") fail("social image", "file is not PNG");
 expect("social image", image.readUInt32BE(16), 1200, "width");
 expect("social image", image.readUInt32BE(20), 630, "height");
 if (imageInfo.size >= 1_000_000) fail("social image", `file should remain below 1 MB (found ${imageInfo.size} bytes)`);
+
+const avatarPath = join(root, "assets/social/dio-odi-symbol-avatar.png");
+const avatar = await readFile(avatarPath);
+const avatarInfo = await stat(avatarPath);
+if (avatar.subarray(1, 4).toString("ascii") !== "PNG") fail("social avatar", "file is not PNG");
+expect("social avatar", avatar.readUInt32BE(16), 512, "width");
+expect("social avatar", avatar.readUInt32BE(20), 512, "height");
+if (avatarInfo.size >= 500_000) fail("social avatar", `file should remain below 500 KB (found ${avatarInfo.size} bytes)`);
 
 const robotsText = await readFile(join(root, "robots.txt"), "utf8");
 if (!robotsText.includes("User-agent: *")) fail("robots.txt", "missing wildcard user agent");

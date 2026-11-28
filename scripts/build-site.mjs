@@ -10,10 +10,10 @@ const origin = "https://concept.danielberanek.cz";
 const projectPath = "/";
 const sourceProjectPath = "/dio-odi-autorsky-koncept/";
 const siteUrl = `${origin}${projectPath}`;
-const imageUrl = `${siteUrl}assets/dio-odi-social-v1.png`;
+const imageUrl = `${siteUrl}assets/social/dio-odi-symbol-og.png`;
 const imageAlt = {
-  cs: "DIO/ODI – AI visibility, entity resolution a znalostní infrastruktura",
-  en: "DIO/ODI – AI visibility, entity resolution and knowledge infrastructure",
+  cs: "Výrazný síťový symbol DIO/ODI se šesti uzly na tmavém pozadí",
+  en: "The DIO/ODI six-node network symbol on a dark background.",
 };
 const robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
 
