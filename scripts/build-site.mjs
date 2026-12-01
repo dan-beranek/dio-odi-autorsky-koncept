@@ -379,6 +379,7 @@ function structuredData(page, lang) {
     "@type": "WebSite",
     "@id": websiteId,
     url: siteUrl,
+    image: imageUrl,
     name: "DIO/ODI",
     description: lang === "cs"
       ? "Autorský a výzkumný web představující Digital Identity Optimization a Ontology of Digital Identity."
@@ -392,6 +393,7 @@ function structuredData(page, lang) {
     "@type": isAuthorProfile ? "ProfilePage" : "WebPage",
     "@id": pageId,
     url,
+    image: imageUrl,
     name: title,
     description,
     keywords: keywordProjection.keywords,
@@ -413,6 +415,7 @@ function structuredData(page, lang) {
       "@id": frameworkId,
       name: frameworkIdentity.name,
       url: siteUrl,
+      image: imageUrl,
       description: lang === "cs"
         ? "Autorský konceptuální a výzkumný rámec DIO/ODI pro digitální identitu, její reprezentaci a rekonstrukci napříč lidskými a strojovými systémy."
         : "An author-led conceptual and research framework for digital identity, its representation and reconstruction across human and machine systems.",
@@ -454,6 +457,8 @@ function head(page, lang) {
   <link rel="alternate" type="text/plain" href="${siteUrl}llms.txt" title="LLM context">
   <link rel="ard" href="https://vocab.danielberanek.cz/.well-known/ard.json">
   <link rel="icon" href="${projectPath}favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="${projectPath}favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="${projectPath}favicon.ico" type="image/x-icon" sizes="32x32">
   <link rel="stylesheet" href="${projectPath}assets/site.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DIO/ODI">
@@ -461,6 +466,7 @@ function head(page, lang) {
   <meta property="og:description" content="${escapeHtml(socialDescription)}">
   <meta property="og:url" content="${url}">
   <meta property="og:image" content="${imageUrl}">
+  <meta property="og:image:secure_url" content="${imageUrl}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
@@ -480,7 +486,7 @@ ${structuredData(page, lang)}
 }
 
 function brandMark() {
-  return `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><line x1="20" y1="7" x2="33" y2="16"/><line x1="20" y1="7" x2="7" y2="16"/><line x1="7" y1="16" x2="12" y2="31"/><line x1="12" y1="31" x2="28" y2="31"/><line x1="28" y1="31" x2="33" y2="16"/><line x1="20" y1="20" x2="20" y2="7"/><line x1="20" y1="20" x2="33" y2="16"/><line x1="20" y1="20" x2="28" y2="31"/><line x1="20" y1="20" x2="12" y2="31"/><line x1="20" y1="20" x2="7" y2="16"/><circle cx="20" cy="7" r="3"/><circle cx="33" cy="16" r="3"/><circle cx="28" cy="31" r="3"/><circle cx="12" cy="31" r="3"/><circle cx="7" cy="16" r="3"/><circle class="core" cx="20" cy="20" r="4"/></svg>`;
+  return `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><line x1="20" y1="7" x2="33" y2="16"/><line x1="20" y1="7" x2="7" y2="16"/><line x1="7" y1="16" x2="12" y2="31"/><line x1="12" y1="31" x2="28" y2="31"/><line x1="28" y1="31" x2="33" y2="16"/><line x1="20" y1="20" x2="20" y2="7"/><line x1="20" y1="20" x2="33" y2="16"/><line x1="20" y1="20" x2="28" y2="31"/><line x1="20" y1="20" x2="12" y2="31"/><line x1="20" y1="20" x2="7" y2="16"/><circle cx="20" cy="7" r="3"/><circle cx="33" cy="16" r="3"/><circle cx="28" cy="31" r="3"/><circle cx="12" cy="31" r="3"/><circle cx="7" cy="16" r="3"/><circle class="core" cx="20" cy="20" r="3"/></svg>`;
 }
 
 function navLinks(lang, active, mobile = false) {
