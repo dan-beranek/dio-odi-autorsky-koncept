@@ -847,4 +847,21 @@ await mkdir(dirname(metadataOutput), { recursive: true });
 await writeFile(resolvedRegistryPath, keywordRegistryText);
 await writeFile(metadataOutput, JSON.stringify(resolvedMetadata, null, 2) + "\n");
 
+
+async function verifySocialPng(relativePath, width, height) {
+  const file = await readFile(join(projectRoot, relativePath));
+  const signature = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
+  if (
+    file.length < 24 ||
+    !file.subarray(0, 8).equals(signature) ||
+    file.readUInt32BE(16) !== width ||
+    file.readUInt32BE(20) !== height
+  ) {
+    throw new Error(`Invalid social PNG ${relativePath}; expected ${width}x${height}.`);
+  }
+}
+
+await verifySocialPng("assets/social/dio-odi-symbol-og.png", 1200, 630);
+await verifySocialPng("assets/social/dio-odi-symbol-avatar.png", 512, 512);
+
 console.log(`Generated ${pages.length * 2} localized HTML pages using canonical keyword registry v${keywordRegistry.registry_version} (${resolvedArtifacts.length} page profiles).`);
