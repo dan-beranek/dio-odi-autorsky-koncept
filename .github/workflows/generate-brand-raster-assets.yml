@@ -3,7 +3,8 @@ name: Generate DIO/ODI raster logo assets
 on:
   push:
     branches:
-      - brand/raster-logo-formats
+      - main
+      - brand/dio-odi-family-20261201
 
 permissions:
   contents: write

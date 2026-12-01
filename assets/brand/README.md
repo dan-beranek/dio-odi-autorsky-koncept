@@ -32,7 +32,7 @@ Pro tmavé plochy použij odpovídající soubor s příponou `-inverse`. Inverz
 
 ## Geometrická poznámka k symbolu
 
-Značka zobrazuje šest uzlů v projekci pětibokého jehlanu: pět uzlů tvoří obvod a šestý leží uvnitř. Je v ní zakresleno **deset spojnic**. Jde o záměrnou stylizaci existující značky z webové hlavičky, nikoli o úplný graf K6 se všemi patnácti hranami. Když je potřeba výslovně znázornit úplný graf K6, použij příslušnou modelovou vizualizaci, ne samotné logo.
+Značka zobrazuje šest stejně velkých uzlů v projekci pětibokého jehlanu: pět uzlů tvoří obvod a šestý leží uvnitř. Je v ní zakresleno **deset spojnic**. Jde o záměrnou stylizaci existující značky z webové hlavičky, nikoli o úplný graf K6 se všemi patnácti hranami. Když je potřeba výslovně znázornit úplný graf K6, použij příslušnou modelovou vizualizaci, ne samotné logo.
 
 ## Rastrové exporty
 
@@ -59,15 +59,19 @@ PNG, WebP a AVIF zachovávají průhledné okolí. JPG má neprůhledný podklad
 
 Rastrové soubory lze znovu vytvořit z kanonických SVG příkazem `node scripts/generate-brand-raster-assets.mjs`. GitHub Actions používá připnutou verzi Sharp a při aktualizaci zdrojových SVG znovu vygeneruje soubory; exportní skript je uložen v `scripts/`.
 
-## Barevnost
+## Barevnost a produktová rodina
 
-| Token | HEX | Role |
+Základní rodinná varianta má všech šest uzlů shodných v průměru, výplni i obrysu; produktový akcent se vyjadřuje jednotnou barvou všech deseti spojnic. Aktuální výjimkou je Planner: zachovává shodnou velikost uzlů, ale centrální uzel je vyplněn jantarově a má tmavý obrys.
+
+| Varianta | Accent | Střed | Role |
 |---|---|---|
-| Ink | `#080b12` | Wordmark a obrysy na světlém pozadí |
-| Paper | `#f7f8fb` | Výplň uzlů světlé varianty |
-| Blue | `#154cff` | Spojnice a centrální uzel |
-| Blue light | `#8eabff` | Spojnice na tmavém pozadí |
-| Paper light | `#f7f8fb` | Wordmark a obrysy na tmavém pozadí |
+| DIO/ODI | `#154cff` | Neutrální | Základní koncept a Referenční model |
+| Apps | `#E5A72F` | Neutrální | Kategorie aplikací |
+| Planner | `#E5A72F` | Vyplněný s tmavým obrysem | Konkrétní aplikace |
+| MCP | `#20B6A6` | Neutrální | Referenční služba |
+| Ink | `#080b12` | — | Wordmark a obrysy na světlém pozadí |
+| Paper | `#f7f8fb` | — | Výplň uzlů světlé varianty |
+| Blue light | `#8eabff` | — | Spojnice na tmavém pozadí |
 
 Světlé varianty jsou optimalizované pro plochu `#f7f8fb`, tmavé pro `#080b12`. Výplň obvodových uzlů odpovídá podkladové ploše, aby spojnice končily vizuálně v uzlech stejně jako v původní webové značce.
 
@@ -79,6 +83,17 @@ Světlé varianty jsou optimalizované pro plochu `#f7f8fb`, tmavé pro `#080b12
 - Samostatný symbol používej pro malé formáty, avatar, navigační prvky a místa, kde je slovní označení zřejmé z okolního kontextu.
 - Pro běžné použití upřednostňuj SVG. Při exportu do PNG zachovej průhledné okolí a odpovídající barevnou variantu.
 - Nepoužívej kořenový `favicon.svg` jako náhradu primárního loga. Favicon je samostatná, tmavě orámovaná adaptace pro rozhraní prohlížeče.
+
+## Produktové varianty
+
+Autorem schválené varianty jsou uloženy v `assets/brand/family/`. Pro každou z nich je k dispozici SVG, 32px PNG favicon a ICO favicon:
+
+- `dio-odi` — modrá `#154cff`, neutrální střed;
+- `apps` — jantarová `#E5A72F`, neutrální střed;
+- `planner` — jantarová `#E5A72F`, vyplněný střed s tmavým obrysem;
+- `mcp` — tyrkysová `#20B6A6`, neutrální střed.
+
+Všechny varianty zachovávají geometrii šesti uzlů a deseti spojnic. Vysoce kvalitní PNG exporty (512px) a víceformátové ICO jsou součástí distribučního balíčku.
 
 ## Doporučené umístění
 
