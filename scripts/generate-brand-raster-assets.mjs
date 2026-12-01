@@ -97,11 +97,12 @@ for (const asset of socialAssets) {
   const source = await readFile(path.join(repoRoot, asset.source));
   const output = path.join(repoRoot, asset.output);
   await sharp(source, { density: 96, failOn: "error" })
+    .resize(asset.width, asset.height, { fit: "fill", kernel: "lanczos3" })
     .png({ compressionLevel: 9, palette: true, quality: 100 })
     .toFile(output);
   const metadata = await sharp(output).metadata();
   if (metadata.format !== "png" || metadata.width !== asset.width || metadata.height !== asset.height) {
-    throw new Error(`Invalid generated social asset: ${asset.output}`);
+    throw new Error(`Invalid generated social asset: ${asset.output}; received ${metadata.format} ${metadata.width}x${metadata.height}, expected png ${asset.width}x${asset.height}`);
   }
   process.stdout.write(`Generated ${asset.output} (${asset.width}x${asset.height})\\n`);
 }
