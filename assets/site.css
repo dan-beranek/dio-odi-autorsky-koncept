@@ -77,7 +77,7 @@ button { color: inherit; }
 .brand-mark { width: 2.05rem; height: 2.05rem; }
 .brand-mark circle { fill: var(--white); stroke: var(--ink); stroke-width: 1.6; }
 .brand-mark line { stroke: var(--blue); stroke-width: 1.6; }
-.brand-mark .core { fill: var(--blue); stroke: var(--blue); }
+.brand-mark .core { fill: var(--white); stroke: var(--ink); }
 .main-nav { display: flex; align-items: center; gap: 1.2rem; }
 .main-nav a {
   position: relative;

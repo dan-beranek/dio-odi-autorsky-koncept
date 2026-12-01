@@ -88,3 +88,21 @@ if (generated !== 24) {
 }
 
 process.stdout.write(`Successfully generated ${generated} raster assets in ${outputDir}\n`);
+const socialAssets = [
+  { source: "assets/social/dio-odi-symbol-og.svg", output: "assets/social/dio-odi-symbol-og.png", width: 1200, height: 630 },
+  { source: "assets/social/dio-odi-symbol-avatar.svg", output: "assets/social/dio-odi-symbol-avatar.png", width: 512, height: 512 },
+];
+
+for (const asset of socialAssets) {
+  const source = await readFile(path.join(repoRoot, asset.source));
+  const output = path.join(repoRoot, asset.output);
+  await sharp(source, { density: 96, failOn: "error" })
+    .png({ compressionLevel: 9, palette: true, quality: 100 })
+    .toFile(output);
+  const metadata = await sharp(output).metadata();
+  if (metadata.format !== "png" || metadata.width !== asset.width || metadata.height !== asset.height) {
+    throw new Error(`Invalid generated social asset: ${asset.output}`);
+  }
+  process.stdout.write(`Generated ${asset.output} (${asset.width}x${asset.height})\\n`);
+}
+
