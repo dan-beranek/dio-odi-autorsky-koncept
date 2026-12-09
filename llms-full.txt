@@ -65,7 +65,7 @@ Identity Collapse is a phenomenon-level outcome outside the taxonomy. Semantic V
 
 ## Machine-readable reference layer
 
-Reference Vocabulary v0.2.2 and the archived Reference Model v0.9.0 provide stable term identifiers, definitions, relations and provenance under the canonical namespace. The vocabulary is SKOS-first and distributed in Turtle and JSON-LD. The archived Reference Model integrates Semantic Change Feed snapshot v0.1.1 (JSON Schema v0.2.0; 45 documented events through 9 November 2026); the live feed is v0.1.4 with 50 events; SCF is a component of the Reference Model, not a separately DOI-identified work. Derived Application Mappings connect DIO/ODI concepts with external technical domains while remaining outside the canonical vocabulary. Each mapping has a human-readable frontend, Markdown, JSON-LD and Turtle RDF; qualified assertions distinguish source conditions, target concepts and non-deterministic relation types.
+Reference Vocabulary v0.2.2 and the archived Reference Model v0.9.0 provide stable term identifiers, definitions, relations and provenance under the canonical namespace. The vocabulary is SKOS-first and distributed in Turtle and JSON-LD. The archived Reference Model integrates Semantic Change Feed snapshot v0.1.1 (JSON Schema v0.2.0; 45 documented events through 9 November 2026); the live feed is v0.1.15 (JSON Schema v0.2.1; 63 events through 25 November 2026); SCF is a component of the Reference Model, not a separately DOI-identified work. Derived Application Mappings connect DIO/ODI concepts with external technical domains while remaining outside the canonical vocabulary. Each mapping has a human-readable frontend, Markdown, JSON-LD and Turtle RDF; qualified assertions distinguish source conditions, target concepts and non-deterministic relation types.
 
 ## Three value branches
 
@@ -89,7 +89,7 @@ English page: https://concept.danielberanek.cz/en/ontology-of-digital-identity/
 
 ## Agent-facing MCP distribution
 
-DIO/ODI MCP v0.1.1 is a public, stateless, read-only Model Context Protocol server exposing a bounded snapshot of the DIO/ODI Reference Model and selected derived Agentic ER and Policy-as-Code mappings. It is a diagnostic and integration-reference interface, not an MVDIO Supervisor or authorization service. Version DOI: https://doi.org/10.5281/zenodo.24123229. Concept DOI: https://doi.org/10.5281/zenodo.24123228. Endpoint: https://mcp.danielberanek.cz/mcp. Source: https://github.com/dan-beranek/dio-odi-mcp.
+DIO/ODI MCP v0.1.5 (6 December 2026) is the current archived software release of the public, stateless, read-only Model Context Protocol server exposing a bounded snapshot of the DIO/ODI Reference Model and selected derived Agentic ER and Policy-as-Code mappings. It is a diagnostic and integration-reference interface, not an MVDIO Supervisor or authorization service. Version DOI: https://doi.org/10.5281/zenodo.24883911. The previous archived v0.1.1 release remains available at https://doi.org/10.5281/zenodo.24123229. Concept DOI: https://doi.org/10.5281/zenodo.24123228. Endpoint: https://mcp.danielberanek.cz/mcp. Source: https://github.com/dan-beranek/dio-odi-mcp.
 
 ## Published Agentic ER planning product
 
