@@ -51,7 +51,7 @@ Po aktivaci GitHub Pages bude web dostupný na:
 8. [Semantic Change Feed](https://vocab.danielberanek.cz/semantic-change-feed/)
 9. [DIO/ODI Application Mappings](https://vocab.danielberanek.cz/mappings/)
 10. [Constraining the Commit Boundary: A DIO/ODI-Informed Authorization Guardrail for Agentic Entity Resolution](https://arxiv.org/abs/2610.37407)
-11. [DIO/ODI MCP v0.1.1 — read-only Model Context Protocol server](https://doi.org/10.5281/zenodo.24123229) (Concept DOI: https://doi.org/10.5281/zenodo.24123228)\n12. [Živý český manifest a changelog](https://danielberanek.cz/manifest-dio/)
+11. [DIO/ODI MCP v0.1.5 — read-only Model Context Protocol server](https://doi.org/10.5281/zenodo.24883911) (previous v0.1.1: https://doi.org/10.5281/zenodo.24123229; Concept DOI: https://doi.org/10.5281/zenodo.24123228)\n12. [Živý český manifest a changelog](https://danielberanek.cz/manifest-dio/)
 
 ## Publikovaný Agentic ER produkt
 
@@ -84,7 +84,7 @@ Workflow `.github/workflows/pages.yml` automaticky nasadí obsah na GitHub Pages
 
 ## Důkazní stav
 
-Repozitář dokumentuje vývoj DIO/ODI od manifestu a konceptuálních prací přes MVDIO a taxonomii Reconstruction Failure Modes k aktuální referenční infrastruktuře: Reference Vocabulary v0.2.2, archivní Reference Model v0.9.0 a integrovaný Semantic Change Feed. Samostatná read-only distribuce DIO/ODI MCP v0.1.1 zpřístupňuje referenční snapshot a vybraná mapování přes Model Context Protocol (DOI: https://doi.org/10.5281/zenodo.24123229; Concept DOI: https://doi.org/10.5281/zenodo.24123228). Odvozená Application Mappings propojují referenční vrstvu s externími technickými doménami. Paper na arXiv představuje jeden konkrétní návrh technické aplikace pro Agentic ER; implementace, piloty a další aplikační směry zůstávají otevřené.
+Repozitář dokumentuje vývoj DIO/ODI od manifestu a konceptuálních prací přes MVDIO a taxonomii Reconstruction Failure Modes k aktuální referenční infrastruktuře: Reference Vocabulary v0.2.2, archivní Reference Model v0.9.0 a integrovaný Semantic Change Feed. Samostatná read-only distribuce DIO/ODI MCP v0.1.5 (DOI: https://doi.org/10.5281/zenodo.24883911; předchozí archivní v0.1.1: https://doi.org/10.5281/zenodo.24123229; Concept DOI: https://doi.org/10.5281/zenodo.24123228) zpřístupňuje referenční snapshot a vybraná mapování přes Model Context Protocol. Odvozená Application Mappings propojují referenční vrstvu s externími technickými doménami. Paper na arXiv představuje jeden konkrétní návrh technické aplikace pro Agentic ER; implementace, piloty a další aplikační směry zůstávají otevřené.
 
 ## Autorství a práva
 
