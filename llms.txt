@@ -11,7 +11,8 @@
 - English overview: https://concept.danielberanek.cz/en/
 - Author website: https://danielberanek.cz/
 - Live Czech manifest and changelog: https://danielberanek.cz/manifest-dio/
-- Canonical multilingual archival edition: https://doi.org/10.5281/zenodo.21610934
+- Canonical multilingual archival edition (Version 1.0.0; Version DOI): https://doi.org/10.5281/zenodo.21610934
+- Manifest Concept DOI (all versions): https://doi.org/10.5281/zenodo.21610933
 - Canonical reference vocabulary: https://vocab.danielberanek.cz/dio-odi/
 - Current archived Reference Model v0.9.0: https://doi.org/10.5281/zenodo.24085589
 - Reference Model source repository: https://github.com/dan-beranek/dio-odi-reference-model/
@@ -43,11 +44,11 @@
 
 ## Primary publications
 
-- [Manifest of DIO and ODI — canonical multilingual edition](https://doi.org/10.5281/zenodo.21610934)
+- [Manifest of DIO and ODI — canonical multilingual edition (Version 1.0.0; Version DOI)](https://doi.org/10.5281/zenodo.21610934) — Concept DOI (all versions): https://doi.org/10.5281/zenodo.21610933
 - [DIO: A Conceptual Framework for Entity-Based Visibility in the Age of AI-Mediated Search](https://doi.org/10.2139/ssrn.7247578)
 - [The Crisis of Entity Resolution in Heterogeneous AI Environments](https://doi.org/10.2139/ssrn.7396398)
-- [Minimum Viable Digital Identity Optimization (DIO)](https://dx.doi.org/10.2139/ssrn.7590979)
-- [From Entity Resolution Anomalies to Reconstruction Failure Modes: A Taxonomic Note Following MVDIO](https://doi.org/10.5281/zenodo.23269323)
+- [Minimum Viable Digital Identity Optimization (DIO)](https://doi.org/10.2139/ssrn.7582778)
+- [From Entity Resolution Anomalies to Reconstruction Failure Modes: A Taxonomic Note Following MVDIO](https://doi.org/10.5281/zenodo.23269323) — SSRN version: https://doi.org/10.2139/ssrn.7590979
 - [DIO/ODI Reference Model v0.9.0](https://doi.org/10.5281/zenodo.24085589)
 - [Constraining the Commit Boundary: A DIO/ODI-Informed Authorization Guardrail for Agentic Entity Resolution](https://arxiv.org/abs/2610.37407)
 - Current DIO/ODI MCP software release v0.1.5 (6 December 2026): https://doi.org/10.5281/zenodo.24883911. Previous archived release v0.1.1: https://doi.org/10.5281/zenodo.24123229. Concept DOI (all versions): https://doi.org/10.5281/zenodo.24123228.

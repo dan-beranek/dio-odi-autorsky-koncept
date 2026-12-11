@@ -41,11 +41,11 @@ Po aktivaci GitHub Pages bude web dostupný na:
 
 ## Primární zdroje
 
-1. [Manifest of Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI): Canonical Multilingual Edition](https://doi.org/10.5281/zenodo.21610934)
+1. [Manifest of Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI): Canonical Multilingual Edition (Version 1.0.0; Version DOI)](https://doi.org/10.5281/zenodo.21610934) — Concept DOI (all versions): https://doi.org/10.5281/zenodo.21610933
 2. [Digital Identity Optimization (DIO): A Conceptual Framework for Entity-Based Visibility in the Age of AI-Mediated Search](https://doi.org/10.2139/ssrn.7247578)
 3. [The Crisis of Entity Resolution in Heterogeneous AI Environments: Data, Financial, and Semantic Dimensions](https://doi.org/10.2139/ssrn.7396398)
-4. [Minimum Viable Digital Identity Optimization (DIO)](https://dx.doi.org/10.2139/ssrn.7590979)
-5. [From Entity Resolution Anomalies to Reconstruction Failure Modes: A Taxonomic Note Following Minimum Viable Digital Identity Optimization (DIO)](https://doi.org/10.5281/zenodo.23269323)
+4. [Minimum Viable Digital Identity Optimization (DIO)](https://doi.org/10.2139/ssrn.7582778)
+5. [From Entity Resolution Anomalies to Reconstruction Failure Modes: A Taxonomic Note Following Minimum Viable Digital Identity Optimization (DIO)](https://doi.org/10.5281/zenodo.23269323) (SSRN version: https://doi.org/10.2139/ssrn.7590979)
 6. [DIO/ODI Reference Model v0.9.0](https://doi.org/10.5281/zenodo.24085589)
 7. [DIO/ODI Reference Vocabulary v0.2.1](https://vocab.danielberanek.cz/dio-odi/)
 8. [Semantic Change Feed](https://vocab.danielberanek.cz/semantic-change-feed/)
