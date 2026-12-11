@@ -11,10 +11,11 @@ const projectPath = "/";
 const imageUrl = `${siteUrl}assets/social/dio-odi-symbol-og.png`;
 const robots = "index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1";
 const citations = [
-  "https://doi.org/10.5281/zenodo.21610934",
+  "https://doi.org/10.5281/zenodo.21610934", // Version DOI (v1.0.0)
+  "https://doi.org/10.5281/zenodo.21610933", // Concept DOI (all versions)
   "https://doi.org/10.2139/ssrn.7247578",
   "https://doi.org/10.2139/ssrn.7396398",
-  "https://dx.doi.org/10.2139/ssrn.7590979",
+  "https://doi.org/10.2139/ssrn.7582778",
   "https://doi.org/10.5281/zenodo.23269323",
   "https://doi.org/10.5281/zenodo.24085589",
   "https://vocab.danielberanek.cz/semantic-change-feed/",
