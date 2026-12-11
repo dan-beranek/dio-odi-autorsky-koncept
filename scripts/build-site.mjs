@@ -94,7 +94,7 @@ function resolveCanonicalProfile(profileId, profile, keywordRegistry) {
   const selections = profile.chunks ?? {};
   if (selections.C0_identity_invariant !== "all") throw new Error(profileId + ": C0 must be exported in full.");
   if (!Array.isArray(selections.C1_reconstruction_environments)) throw new Error(profileId + ": C1 must be an explicit ordered selection.");
-  if (selections.C4_k6 !== "all" && selections.C4_k6 !== "none") throw new Error(profileId + ": K6 must be complete or absent.");
+  if (selections.C4_semantic_connectome !== "all" && selections.C4_semantic_connectome !== "none") throw new Error(profileId + ": Semantic Connectome must be selected as a complete block or not at all.");
 
   const resolved = [];
   const resolvedChunks = {};
