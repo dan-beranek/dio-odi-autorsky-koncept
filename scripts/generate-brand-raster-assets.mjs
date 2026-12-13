@@ -88,6 +88,39 @@ if (generated !== 24) {
 }
 
 process.stdout.write(`Successfully generated ${generated} raster assets in ${outputDir}\n`);
+
+const familyVariants = ["dio-odi", "apps", "mcp", "planner"];
+const familySizes = [512, 1024];
+const familyDir = path.join(brandDir, "family");
+let familyGenerated = 0;
+
+for (const variant of familyVariants) {
+  const svg = await readFile(path.join(familyDir, `${variant}.svg`));
+  for (const size of familySizes) {
+    const output = path.join(familyDir, `${variant}-${size}.png`);
+    await sharp(svg, { density: 1024, failOn: "error" })
+      .resize(size, size, {
+        fit: "contain",
+        position: "centre",
+        kernel: "lanczos3",
+        background: { r: 0, g: 0, b: 0, alpha: 0 },
+      })
+      .png({ compressionLevel: 9, palette: true, quality: 100 })
+      .toFile(output);
+
+    const metadata = await sharp(output).metadata();
+    if (metadata.format !== "png" || metadata.width !== size || metadata.height !== size || !metadata.hasAlpha) {
+      throw new Error(`Invalid family asset: ${output}; expected transparent PNG ${size}x${size}.`);
+    }
+    familyGenerated += 1;
+    process.stdout.write(`Generated ${output} (${size}x${size})\\n`);
+  }
+}
+
+if (familyGenerated !== 8) {
+  throw new Error(`Expected 8 family PNG exports, generated ${familyGenerated}.`);
+}
+
 const socialAssets = [
   { source: "assets/social/dio-odi-symbol-og.svg", output: "assets/social/dio-odi-symbol-og.png", width: 1200, height: 630 },
   { source: "assets/social/dio-odi-symbol-avatar.svg", output: "assets/social/dio-odi-symbol-avatar.png", width: 512, height: 512 },

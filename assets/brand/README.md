@@ -86,14 +86,22 @@ Světlé varianty jsou optimalizované pro plochu `#f7f8fb`, tmavé pro `#080b12
 
 ## Produktové varianty
 
-Autorem schválené varianty jsou uloženy v `assets/brand/family/`. Pro každou z nich je k dispozici SVG, 32px PNG favicon a ICO favicon:
+Autorem schválené varianty jsou uloženy v `assets/brand/family/`. Pro každou z nich je k dispozici kanonické SVG, 32px PNG favicon, ICO favicon a samostatné průhledné PNG exporty v rozměrech 512 × 512 a 1024 × 1024 px:
 
 - `dio-odi` — modrá `#154cff`, neutrální střed;
 - `apps` — jantarová `#E5A72F`, neutrální střed;
 - `planner` — jantarová `#E5A72F`, vyplněný střed s tmavým obrysem;
 - `mcp` — tyrkysová `#20B6A6`, neutrální střed.
 
-Všechny varianty zachovávají geometrii šesti uzlů a deseti spojnic. Vysoce kvalitní PNG exporty (512px) a víceformátové ICO jsou součástí distribučního balíčku.
+Všechny varianty zachovávají geometrii šesti uzlů a deseti spojnic. Planner navíc zachovává jantarovou výplň centrálního uzlu. Větší PNG exporty se generují přímo z odpovídajících SVG příkazem `node scripts/generate-brand-raster-assets.mjs`; generování ověřuje rozměry i alfa kanál a GitHub Actions soubory ukládá zpět do repozitáře.
+
+Názvy exportů odpovídají vzoru `{varianta}-{rozměr}.png`, například:
+- `dio-odi-512.png` a `dio-odi-1024.png`
+- `apps-512.png` a `apps-1024.png`
+- `mcp-512.png` a `mcp-1024.png`
+- `planner-512.png` a `planner-1024.png`
+
+Všechny PNG varianty mají průhledné pozadí. Původní `*.png` bez velikostního suffixu zůstává 32px faviconem; větší exporty jej nenahrazují.
 
 ## Doporučené umístění
 
