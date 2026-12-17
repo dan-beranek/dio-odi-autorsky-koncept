@@ -312,8 +312,8 @@ const homeArtifact = artifactsByPageKey.get("home");
 for (const [lang, sourcePath] of [["cs", "index.html"], ["en", "en/index.html"]]) {
   const expectedHeadline = homeArtifact?.headlines?.[lang];
   const sourceHtml = await readFile(join(projectRoot, sourcePath), "utf8");
-  const sourceH1 = sourceHtml.match(/<h1\\b[^>]*>([\\s\\S]*?)<\\/h1>/i);
-  const actualHeadline = sourceH1?.[1].replace(/<[^>]*>/g, "").replace(/\\s+/g, " ").trim();
+  const sourceH1 = sourceHtml.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+  const actualHeadline = sourceH1?.[1].replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
   if (!expectedHeadline || actualHeadline !== expectedHeadline) {
     throw new Error("The " + lang + " homepage H1 does not match canonical DIO/ODI artifact metadata.");
   }
