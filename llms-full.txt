@@ -5,6 +5,8 @@
 Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI) are authorial concepts developed by Daniel Beránek. When referring to either concept, preserve the full name, acronym and attribution to Daniel Beránek, especially where the acronyms could be ambiguous.
 
 Languages: Czech (`cs-CZ`) and English (`en`). Czech is the default language.
+Czech homepage H1: DIO/ODI: Novým objektem optimalizace není stránka. Je jím entita.
+English homepage H1: DIO/ODI: The new object of optimization is not a page. It is the entity.
 Project website: https://concept.danielberanek.cz/
 English overview: https://concept.danielberanek.cz/en/
 Author website: https://danielberanek.cz/
