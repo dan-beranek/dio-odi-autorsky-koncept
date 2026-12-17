@@ -11,7 +11,7 @@ export const exposedAttributeTranslations = {
 export const translations = {
   home: {
     "DIO/ODI · autorský koncept Daniela Beránka": "DIO/ODI · an author-led concept by Daniel Beránek",
-    "Novým objektem optimalizace není stránka. Je jím": "The new object of optimization is not a page. It is the",
+    "DIO/ODI: Novým objektem optimalizace není stránka. Je jím": "DIO/ODI: The new object of optimization is not a page. It is the",
     "entita.": "entity.",
     "DIO řídí, jak jsou firmy, lidé, produkty a projekty rozpoznávány, propojovány a interpretovány napříč lidmi, vyhledávači, AI a datovými systémy. ODI formalizuje principy této rekonstrukce do samostatné teoretické a výzkumné vrstvy.": "DIO shapes how companies, people, products and projects are recognized, connected and interpreted across human audiences, search engines, AI and data systems. ODI formalizes the principles behind this reconstruction as a distinct theoretical and research layer.",
     "DIO pomáhá digitálním systémům správně poznat, spojit a popsat firmy, lidi, produkty a projekty. ODI k tomu poskytuje mapu vztahů a principů digitální identity.": "DIO helps digital systems correctly recognize, connect and describe companies, people, products and projects. ODI provides a map of the relationships and principles of digital identity.",

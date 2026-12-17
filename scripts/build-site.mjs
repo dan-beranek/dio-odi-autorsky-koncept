@@ -308,6 +308,16 @@ for (const artifact of artifacts) {
   });
 }
 if (artifactsByPageKey.size !== pages.length) throw new Error("A page is missing its canonical surface profile.");
+const homeArtifact = artifactsByPageKey.get("home");
+for (const [lang, sourcePath] of [["cs", "index.html"], ["en", "en/index.html"]]) {
+  const expectedHeadline = homeArtifact?.headlines?.[lang];
+  const sourceHtml = await readFile(join(projectRoot, sourcePath), "utf8");
+  const sourceH1 = sourceHtml.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);
+  const actualHeadline = sourceH1?.[1].replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
+  if (!expectedHeadline || actualHeadline !== expectedHeadline) {
+    throw new Error("The " + lang + " homepage H1 does not match canonical DIO/ODI artifact metadata.");
+  }
+}
 
 const navItems = {
   cs: [
@@ -390,12 +400,14 @@ function structuredData(page, lang) {
     publisher: { "@id": personId },
     about: [{ "@id": dioId }, { "@id": odiId }]
   };
+  const homepageHeadline = artifactsByPageKey.get(page.key)?.headlines?.[lang];
   const pageNode = {
     "@type": isAuthorProfile ? "ProfilePage" : "WebPage",
     "@id": pageId,
     url,
     image: imageUrl,
     name: title,
+    ...(homepageHeadline ? { headline: homepageHeadline } : {}),
     description,
     keywords: keywordProjection.keywords,
     inLanguage: lang === "cs" ? "cs-CZ" : "en",
