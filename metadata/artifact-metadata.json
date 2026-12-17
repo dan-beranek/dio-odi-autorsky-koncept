@@ -43,7 +43,11 @@
         "https://concept.danielberanek.cz/",
         "https://concept.danielberanek.cz/en/"
       ],
-      "artifact_role": "Bilingual top-level presentation of DIO/ODI as one author-led framework with three distinct value branches."
+      "artifact_role": "Bilingual top-level presentation of DIO/ODI as one author-led framework with three distinct value branches.",
+      "headlines": {
+        "cs": "DIO/ODI: Novým objektem optimalizace není stránka. Je jím entita.",
+        "en": "DIO/ODI: The new object of optimization is not a page. It is the entity."
+      }
     },
     {
       "id": "dio-odi-concept-visibility",
