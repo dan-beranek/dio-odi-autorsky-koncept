@@ -2,6 +2,11 @@
 
 > Official Czech and English project website presenting Digital Identity Optimization (DIO) and Ontology of Digital Identity (ODI), authored by Daniel Beránek. DIO addresses how entities are represented, recognized, connected and interpreted across people, search engines, AI systems and data systems. ODI is the related theoretical, research and IP layer.
 
+## Primary homepage headings
+
+- Czech: DIO/ODI: Novým objektem optimalizace není stránka. Je jím entita.
+- English: DIO/ODI: The new object of optimization is not a page. It is the entity.
+
 ## Canonical identity
 
 - Author: Daniel Beránek
