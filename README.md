@@ -17,6 +17,10 @@ The current archived Reference Model release is v0.9.0. It integrates the SKOS-f
 
 ---
 
+## Identita hlavní stránky
+
+Česká a anglická hlavní stránka používají samostatně formulované H1 podle svého jazyka a kontextu. Správa těchto nadpisů se řídí společným [DIO/ODI doporučením pro identitu hlavních stránek a H1](https://github.com/dan-beranek/dio-odi-reference-model/blob/main/docs/project-landing-page-identity-and-h1-guidance.md). Nejde o povinnost doslovně kopírovat název entity ani o šablonu pro H1 všech podstránek.
+
 ## Veřejný web
 
 Po aktivaci GitHub Pages bude web dostupný na:
